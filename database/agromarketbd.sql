@@ -1,3 +1,7 @@
+-- Sanitized demo database dump for AgroMarket.
+-- Real user emails, phone numbers, addresses and password hashes were removed before publishing.
+-- Demo accounts use demo@example.com style addresses; set your own passwords after import.
+
 -- phpMyAdmin SQL Dump
 -- version 4.9.0.1
 -- https://www.phpmyadmin.net/
@@ -66,16 +70,16 @@ CREATE TABLE `orders` (
 --
 
 INSERT INTO `orders` (`id`, `user_id`, `total`, `status`, `payment_method`, `shipping_address`, `phone`, `notes`, `created_at`) VALUES
-(1, 3, '600.00', 'pending', 'cash', 'Sayednagar(b-block),Panirpump,Vatara,Dhaka\nEuro Tower', '01710340606', '', '2026-05-12 15:06:36'),
-(2, 4, '600.00', 'delivered', 'cash', 'Sayednagar,Notunbazar,Dhaka', '01521726708', 'দ্রুত দিয়েন।মেহমান আসবে।', '2026-05-12 15:14:25'),
-(3, 4, '1500.00', 'processing', 'cash', 'Sayednagar,Notunbazar,Dhaka', '01521726708', 'দ্রুত দিয়েন। বাসায় সবার জন্য নিচ্ছি।ভালোগুলা দিয়েন।', '2026-05-12 15:49:36'),
-(4, 4, '500.00', 'pending', 'cash', 'Sayednagar,Notunbazar,Dhaka', '01521726708', '', '2026-05-12 15:55:59'),
-(5, 4, '250.00', 'pending', 'cash', 'Sayednagar,Notunbazar,Dhaka', '01521726708', '', '2026-05-12 16:05:19'),
-(6, 4, '1000.00', 'shipped', 'cash', 'Sayednagar,Notunbazar,Dhaka', '01521726708', '', '2026-05-12 22:07:09'),
-(7, 7, '75.00', 'delivered', 'cash', 'syednagor,badda,Dhaka', '01317734591', 'delivery taratari chai', '2026-05-13 01:08:35'),
-(8, 9, '276.00', 'delivered', 'bkash', 'village:satarkul; house:uiu', '01311000000', 'taja taja aam chai.....', '2026-05-13 01:21:40'),
-(9, 9, '320.00', 'delivered', 'nagad', 'village:satarkul; house:uiu', '01311000000', 'kochi lau chai.. naoile ferot pathai dibo', '2026-05-13 01:27:44'),
-(10, 7, '80.00', 'delivered', 'cash', 'syednagor,badda,Dhaka', '01317734591', '', '2026-05-13 01:42:59');
+(1, 3, '600.00', 'pending', 'cash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-12 15:06:36'),
+(2, 4, '600.00', 'delivered', 'cash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-12 15:14:25'),
+(3, 4, '1500.00', 'processing', 'cash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-12 15:49:36'),
+(4, 4, '500.00', 'pending', 'cash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-12 15:55:59'),
+(5, 4, '250.00', 'pending', 'cash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-12 16:05:19'),
+(6, 4, '1000.00', 'shipped', 'cash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-12 22:07:09'),
+(7, 7, '75.00', 'delivered', 'cash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-13 01:08:35'),
+(8, 9, '276.00', 'delivered', 'bkash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-13 01:21:40'),
+(9, 9, '320.00', 'delivered', 'nagad', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-13 01:27:44'),
+(10, 7, '80.00', 'delivered', 'cash', 'Dhaka, Bangladesh', '01XXXXXXXXX', '', '2026-05-13 01:42:59');
 
 -- --------------------------------------------------------
 
@@ -181,16 +185,16 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `password`, `role`, `phone`, `address`, `created_at`) VALUES
-(1, 'Admin', 'admin@agromarket.com', '$2y$10$roT.j.Sx/15f7i0ZxVhfr.EIY79SJcJZEE6NfX84ABPIStbZgkXF2', 'admin', '01710340606', 'Dhaka, Bangladesh', '2026-05-12 14:58:31'),
-(2, 'Snahat Rahman', 'rafi567352@gmail.com', '$2y$10$7Q/1jwqDVBQmSdxZNNJx2uTPqbC3fNKo57g3rmggcsS7b8qxVpXze', 'farmer', '01710340606', 'Sayednagar(b-block),Panirpump,Vatara,Dhaka\nEuro Tower', '2026-05-12 15:02:23'),
-(3, 'Sinbaad', 'snahat567349@gmail.com', '$2y$10$itYaQR/f76Adp7Jtjmnh5OH1nXqHiyDU8JUkLrtzv2pGICbDPa8gK', 'consumer', '01710340606', 'Sayednagar(b-block),Panirpump,Vatara,Dhaka\nEuro Tower', '2026-05-12 15:05:47'),
-(4, 'Md Sadman Sadat', 'mdsadmansadat2005@gmail.com', '$2y$10$VsSBzhrbsC2HsJXSRSZoje9DsNROSmZ2f.mjmeasda.u3JZpmrm0C', 'consumer', '01521726708', 'Sayednagar,Notunbazar,Dhaka', '2026-05-12 15:10:58'),
-(6, 'সাদমান', 'sadmansadatwork2006@gmail.com', '$2y$10$rtz.j4SfDbIe1X.4G8MpEOzkNGCjs3TiQeksBmiPQtIcnPUs2FZrO', 'farmer', '01857579298', 'Patuapara,Dinajpur,Sadar,Dinajpur', '2026-05-12 15:34:15'),
-(7, 'nila', 'nusratnila951@gmail.com', '$2y$10$QQ9ATeC4Wz0oxg7hABSkkuRR4llYR5HW90Z/IwJHhYWd90CnHC1oq', 'consumer', '01317734591', 'syednagor,badda,Dhaka', '2026-05-13 01:06:01'),
-(8, 'Asik Ali', 'aali@gmail.com', '$2y$10$3zfFIkRXQZk13trvk61dhOt0XgW4utjAQkbwb3/XiN/8UT/BODrte', 'farmer', '01700000000', 'vatara sayed nagar, badda, dhaka', '2026-05-13 01:14:52'),
-(9, 'Ashique', 'farmer101@gmail.com', '$2y$10$YleHC9u3l9GpKg8wfWxuRuhgS2a0qNJlKu2YC9/lEQQv7UL5JPISO', 'consumer', '01311000000', 'village:satarkul; house:uiu', '2026-05-13 01:19:47'),
-(10, 'nila', 'nusratnila@gmail.com', '$2y$10$8QBJA2GDTx7s9hROzrXZPuR8djfRRu9TgwfXp810s2oprUdDRMluu', 'farmer', '01317734591', 'nandail,mymensingh', '2026-05-13 01:35:29'),
-(12, 'masfica', 'masficaalam@gmail.com', '$2y$10$BE7irvliMKYBNT5HqetxDOw3mx5ygfN50IuAHgCwhbIHDxZzxPJKe', 'consumer', '01973952067', 'dhaka', '2026-05-15 20:01:42');
+(1, 'Demo User 1', 'demo1@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'admin', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-12 14:58:31'),
+(2, 'Demo User 2', 'demo2@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'farmer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-12 15:02:23'),
+(3, 'Demo User 3', 'demo3@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'consumer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-12 15:05:47'),
+(4, 'Demo User 4', 'demo4@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'consumer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-12 15:10:58'),
+(6, 'Demo User 6', 'demo6@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'farmer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-12 15:34:15'),
+(7, 'Demo User 7', 'demo7@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'consumer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-13 01:06:01'),
+(8, 'Demo User 8', 'demo8@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'farmer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-13 01:14:52'),
+(9, 'Demo User 9', 'demo9@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'consumer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-13 01:19:47'),
+(10, 'Demo User 10', 'demo10@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'farmer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-13 01:35:29'),
+(12, 'Demo User 12', 'demo12@example.com', '$2y$10$demoplaceholderhashvalue0000000000000000000000000000', 'consumer', '01XXXXXXXXX', 'Dhaka, Bangladesh', '2026-05-15 20:01:42');
 
 --
 -- Indexes for dumped tables
